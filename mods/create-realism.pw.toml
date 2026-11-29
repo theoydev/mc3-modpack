@@ -1,13 +1,13 @@
 name = "Create Realism"
-filename = "realism-0.6.6-mc1.21.1-neoforge.jar"
+filename = "realism-0.7.1-mc1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/8YVMtzCO/versions/3vEkAjDR/realism-0.6.6-mc1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/8YVMtzCO/versions/xqaFlIAi/realism-0.7.1-mc1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "75ba295a5e34d18ca5ad790bcdeab9f984afe1414299c1285fb146f704b28e71603b47ccf21959d79e6619bc6920df83147b0bb9c0ae827869e12978630e3fb8"
+hash = "6ffa974b27d9a4e4c6ee8ffa9d910b548a7a4c4ca0217c704da03f921924e0c1907da80dfd6667a4ef216a16910bef472bf84ef0c7031fe8299310d70a9c19df"
 
 [update]
 [update.modrinth]
 mod-id = "8YVMtzCO"
-version = "3vEkAjDR"
+version = "xqaFlIAi"
